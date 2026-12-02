@@ -41,21 +41,26 @@ I enjoy developing software from concept to deployment, including system archite
 
 Here are some of my web development projects, showcasing my experience in building modern web applications and digital solutions.
 
-### 1. Bondol Tour
+### 1. Personal Portfolio
+
+A personal portfolio website showcasing my professional profile, technical skills, projects, and experience as a Full Stack Developer and Software Engineer.
+🔗 Website: https://dedearya96.github.io/
+
+### 2. Bondol Tour
 
 **Tour & Travel Website**
 
 A web platform designed for tour and travel services, providing visitors with information about travel experiences and available tour services.
 🔗 **Website:** [https://bondoltour.freedev.app/](https://bondoltour.freedev.app/)
 
-### 2. Bondol Spa
+### 3. Bondol Spa
 
 **Spa & Wellness Website**
 
 A website designed for spa and wellness services, presenting treatments and service information through a dedicated online platform.
 🔗 **Website:** [https://bondolspa.freedev.app/](https://bondolspa.freedev.app/)
 
-### 3. Bondol Rental
+### 4. Bondol Rental
 
 **Vehicle Rental Website**
 
