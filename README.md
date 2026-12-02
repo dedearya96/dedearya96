@@ -35,6 +35,35 @@ I enjoy developing software from concept to deployment, including system archite
 
 ---
 
+---
+
+## 🚀 Featured Projects / Portfolio Projects
+
+Here are some of my web development projects, showcasing my experience in building modern web applications and digital solutions.
+
+### 1. Bondol Tour
+
+**Tour & Travel Website**
+
+A web platform designed for tour and travel services, providing visitors with information about travel experiences and available tour services.
+🔗 **Website:** [https://bondoltour.freedev.app/](https://bondoltour.freedev.app/)
+
+### 2. Bondol Spa
+
+**Spa & Wellness Website**
+
+A website designed for spa and wellness services, presenting treatments and service information through a dedicated online platform.
+🔗 **Website:** [https://bondolspa.freedev.app/](https://bondolspa.freedev.app/)
+
+### 3. Bondol Rental
+
+**Vehicle Rental Website**
+
+A web platform for vehicle rental services, providing an online presence for rental information and services.
+🔗 **Website:** [https://bondolrental.freedev.app/](https://bondolrental.freedev.app/)
+
+---
+
 ## 🛠️ Tech Stack & Technologies
 
 ### Programming Languages
@@ -177,33 +206,6 @@ I'm always open to interesting projects, collaboration, and new opportunities.
   <b>Building the future, one line of code at a time. 🚀</b>
 </p>
 
----
 
-## 🚀 Featured Projects / Portfolio Projects
-
-Here are some of my web development projects, showcasing my experience in building modern web applications and digital solutions.
-
-### 1. Bondol Tour
-
-**Tour & Travel Website**
-
-A web platform designed for tour and travel services, providing visitors with information about travel experiences and available tour services.
-🔗 **Website:** [https://bondoltour.freedev.app/](https://bondoltour.freedev.app/)
-
-### 2. Bondol Spa
-
-**Spa & Wellness Website**
-
-A website designed for spa and wellness services, presenting treatments and service information through a dedicated online platform.
-🔗 **Website:** [https://bondolspa.freedev.app/](https://bondolspa.freedev.app/)
-
-### 3. Bondol Rental
-
-**Vehicle Rental Website**
-
-A web platform for vehicle rental services, providing an online presence for rental information and services.
-🔗 **Website:** [https://bondolrental.freedev.app/](https://bondolrental.freedev.app/)
-
----
 
 
