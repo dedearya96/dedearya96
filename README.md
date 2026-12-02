@@ -188,13 +188,6 @@ Here are some of my web development projects, showcasing my experience in buildi
 **Tour & Travel Website**
 
 A web platform designed for tour and travel services, providing visitors with information about travel experiences and available tour services.
-
-\<p align="left">
-&#x20; \<a href="[https://bondoltour.freedev.app/](https://bondoltour.freedev.app/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live%20Demo-Visit%20Website-0EA5E9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
 🔗 **Website:** [https://bondoltour.freedev.app/](https://bondoltour.freedev.app/)
 
 ### 2. Bondol Spa
@@ -202,13 +195,6 @@ A web platform designed for tour and travel services, providing visitors with in
 **Spa & Wellness Website**
 
 A website designed for spa and wellness services, presenting treatments and service information through a dedicated online platform.
-
-\<p align="left">
-&#x20; \<a href="[https://bondolspa.freedev.app/](https://bondolspa.freedev.app/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live%20Demo-Visit%20Website-0EA5E9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
 🔗 **Website:** [https://bondolspa.freedev.app/](https://bondolspa.freedev.app/)
 
 ### 3. Bondol Rental
@@ -216,9 +202,6 @@ A website designed for spa and wellness services, presenting treatments and serv
 **Vehicle Rental Website**
 
 A web platform for vehicle rental services, providing an online presence for rental information and services.
-
-\<p align="left">   \<a href="[https://bondolrental.freedev.app/](https://bondolrental.freedev.app/)" target="\_blank">     \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Website-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Live%20Demo-Visit%20Website-0EA5E9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
-
 🔗 **Website:** [https://bondolrental.freedev.app/](https://bondolrental.freedev.app/)
 
 ---
